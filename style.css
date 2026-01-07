@@ -1,0 +1,52 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  max-width: 420px;
+  margin: 40px auto;
+  padding: 24px;
+  background: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.card {
+  padding: 12px 16px;
+  margin: 10px 0;
+  border-radius: 8px;
+  font-weight: 500;
+}
+
+.card--food {
+  background-color: #e6f4ea;
+  color: #1e7f4f;
+}
+
+.card--transport {
+  background-color: #e8f0fe;
+  color: #1a4fb3;
+}
+
+.card--leisure {
+  background-color: #fff4e5;
+  color: #b26a00;
+}
+
+.card--other {
+  background-color: #f3e8ff;
+  color: #6b2fa6;
+}
+
+.card--total {
+  background-color: #111827;
+  color: #ffffff;
+  font-weight: bold;
+  margin-top: 16px;
+}
